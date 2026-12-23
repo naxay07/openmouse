@@ -44,7 +44,7 @@ export class M484PreviewClient implements KeyboardClient {
       brand: this.brand, name: this.name, connectionType: "Wired", connectionDetail: "Preview",
       firmware: [identity.firmware, identity.build], firmwareVersion: identity.firmware,
       serial: null, layout: "ANSI", activeProfile: null, profileCount: null, profileNames: [], ui: { family: "redragon" },
-      m484: { identity, model, configuration: this.configuration, writable: true },
+      m484: { identity, model, configuration: this.configuration, writable: true, capabilities: model.capabilities, catalogued: true },
     };
     return { vendorStatus: status, m484AntiShake: this.antiShake };
   }
